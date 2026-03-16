@@ -1,0 +1,6 @@
+playwright==1.42.0
+pillow==10.3.0
+scikit-learn==1.4.1
+requests==2.31.0
+numpy==1.26.4
+colorthief==0.2.1
